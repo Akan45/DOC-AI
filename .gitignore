@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+
+# VSCode
+.vscode/
+
+# Virtual env
+venv/
+env/
+ENV/
+
+# Data (DO NOT UPLOAD)
+data/uploads/*
+data/app_chunks/*
+data/app_embeddings/*
+data/chunks/*
+data/embeddings/*
+data/faiss/*
+*.faiss
+*.index
+*.npy
+*.pdf
+*.txt
+
+# Huggingface cache
+.cache/
+huggingface/
